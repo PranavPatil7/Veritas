@@ -1,22 +1,10 @@
+## Veritas – Generative AI Robustness and Hallucination Detection Framework                          
+
+
 <p align="center">
   <img src="docs/assets/hero.png" alt="Guardian of Truth — white-box hallucination detection for GigaChat" width="100%">
 </p>
 
-<p align="center">
-  <img alt="Python 3.10+" src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white">
-  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-2.2%2B-EE4C2C?logo=pytorch&logoColor=white">
-  <img alt="License: MIT" src="https://img.shields.io/badge/code%20license-MIT-2563EB">
-  <img alt="Purple Hack 2026" src="https://img.shields.io/badge/Purple%20Hack%202026-2nd%20place-7C3AED">
-</p>
-
-<p align="center">
-  <a href="docs/research_report.md"><strong>Research report</strong></a> ·
-  <a href="docs/experiment_log.md"><strong>Experiments</strong></a> ·
-  <a href="docs/code_walkthrough.md"><strong>Code</strong></a> ·
-  <a href="docs/evidence.md"><strong>Evidence</strong></a> ·
-  <a href="docs/reproducibility.md"><strong>Reproducibility</strong></a> ·
-  <a href="README_RU.md"><strong>Русская версия</strong></a>
-</p>
 
 ---
 
