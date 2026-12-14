@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+
+# Models and generated artifacts
+artifacts/*.joblib
+artifacts/*.json
+features/*.npz
+features/*.json
+!features/README.md
+!features/manifest.example.json
+
+# Private competition data and predictions
+data/bench/*private*.csv
+data/generated/
+*_scores.csv
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "model_id": "ai-sage/GigaChat3-10B-A1.8B-bf16",
+  "probe_layers": [3, 9, 15],
+  "n_uncertainty_scalars": 18,
+  "pca_first_token": 32,
+  "pca_mean_token": 16,
+  "logistic_regression_C": 0.07,
+  "class_weight": null,
+  "synthetic_weight": 0,
+  "add_hidden_state_norms": true,
+  "direction_source": {
+    "L3": "training",
+    "L3_mean": "training",
+    "L9": "training",
+    "L9_mean": "training",
+    "L15": "training",
+    "L15_mean": "training"
+  },
+  "expected_feature_dimension": 174,
+  "reported_public_pr_auc": null,
+  "random_state": 42
+}
